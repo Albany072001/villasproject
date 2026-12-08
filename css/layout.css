@@ -1,3 +1,7 @@
+/*==============================================
+ STRUCTURAL ORGANIZATION, POSITIONING, SIZING
+===============================================*/
+
 .container {
     width: 100%;
     max-width: var(--container-max-width);
@@ -37,11 +41,4 @@
     display: grid;
     grid-template-columns: 1fr;
     gap: var(--grid-gap);
-}
-
-/* Viewport 3: Tablet */
-@media (min-width: 768px) {
-    .split-layout {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
 }
