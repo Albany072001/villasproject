@@ -1,0 +1,363 @@
+@import url('https://fonts.googleapis.com/css2?family=Imperial+Script&display=swap');
+
+/* =========================
+   VIEWPORT 1 — 0 – 479px
+   =========================*/
+
+:root {
+    /* Colors */
+    --color-primary: #af96ac;
+    --color-secondary: #73577e;
+    --color-background: #ffffff;
+    --color-text: #242424;
+    --color-white: #ffffff;
+    --color-black: #000000;
+
+    /* Typography */
+    --font-body: Arial, sans-serif;
+    --font-heading: Georgia, serif;
+    --font-display: "Imperial Script", cursive;
+
+    /* Typography — Font Sizes */
+    --font-size-xs: 0.75rem;
+    --font-size-sm: 0.875rem;
+    --font-size-base: 1rem;
+    --font-size-lg: 1.125rem;
+    --font-size-xl: 1.25rem;
+    --font-size-h1: 2.5rem;
+    --font-size-h2: 2rem;
+    --font-size-h3: 1.5rem;
+    --font-size-h4: 1.25rem;
+    --font-size-h5: 1.125rem;
+    --font-size-h6: 1rem;
+
+    /* Typography — Font Weights */
+    --font-weight-thin: 100;
+    --font-weight-extra-light: 200;
+    --font-weight-light: 300;
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --font-weight-extra-bold: 800;
+    --font-weight-black: 900;
+
+    /* Typography — Line Heights */
+    --line-height-none: 1;
+    --line-height-tight: 1.15;
+    --line-height-snug: 1.25;
+    --line-height-normal: 1.5;
+    --line-height-relaxed: 1.625;
+    --line-height-loose: 2;
+
+    /* Typography — Letter Spacing */
+    --letter-spacing-tighter: -0.05em;
+    --letter-spacing-tight: -0.025em;
+    --letter-spacing-normal: 0;
+    --letter-spacing-wide: 0.025em;
+    --letter-spacing-wider: 0.05em;
+    --letter-spacing-widest: 0.1em;
+
+    /* Spacing */
+    --space-xs: 0.25rem;
+    --space-sm: 0.5rem;
+    --space-md: 1rem;
+    --space-lg: 2rem;
+    --space-xl: 4rem;
+    --space-2xl: 6rem;
+
+    /* Layout */
+    --container-max-width: 1440px;
+    --container-padding: 16px;
+    --section-padding: 48px;
+    --grid-columns: 1;
+    --grid-gap: 16px;
+
+    /* Header */
+    --header-height: 47px;
+    --header-background: #fcf7ec;
+    --header-icon-color: #616773;
+
+    /* Hero — Dimensions */
+
+    --hero-min-height: 557px;
+    --hero-content-max-width: 1200px;
+    --hero-content-padding: 12px;
+    --hero-content-offset: 0px;
+
+    /* Hero — Background */
+
+    --hero-overlay-opacity: 0.25;
+    --hero-background-position: center 50%;
+
+    /* Hero — Decorative Frame */
+
+    --hero-frame-inset-x: 13px;
+    --hero-frame-inset-y: 71px;
+    --hero-frame-width: 94%;
+    --hero-frame-max-width: 1215px;
+
+    /* Hero — Typography */
+    --hero-location-size: 0.5625rem;
+    --hero-title-size: clamp(2rem, 14.5vw, 4.25rem);
+    --hero-subtitle-size: 0.875rem;
+    --hero-cta-size: 0.9375rem;
+
+    --hero-location-weight: var(--font-weight-regular);
+    --hero-title-weight: var(--font-weight-regular);
+    --hero-subtitle-weight: var(--font-weight-regular);
+    --hero-cta-weight: var(--font-weight-regular);
+
+    --hero-location-line-height: var(--line-height-normal);
+    --hero-title-line-height: var(--line-height-none);
+    --hero-subtitle-line-height: var(--line-height-snug);
+    --hero-cta-line-height: var(--line-height-normal);
+
+    /* Hero — Content Spacing */
+    --hero-location-spacing: 4px;
+    --hero-title-spacing: 4px;
+    --hero-cta-spacing: 44px;
+
+    /* Hero — Subtitle Decoration */
+    --hero-subtitle-line-width: 0px;
+    --hero-subtitle-line-gap: 16px;
+    --hero-subtitle-line-height-decoration: 1px;
+
+    /* Hero — CTA Dimensions */
+    --hero-cta-width: 231px;
+    --hero-cta-height: 41px;
+    --hero-cta-padding-x: 20px;
+    --hero-cta-padding-y: 8px;
+
+    /* Transitions */
+    --transition-fast: 150ms ease;
+    --transition-normal: 300ms ease;
+    --transition-slow: 600ms ease;
+
+    /* Z-index */
+    --z-base: 0;
+    --z-overlay: 10;
+    --z-header: 100;
+    --z-modal: 1000;
+
+    /* Grid System */
+    --layout-columns: 4;
+    --layout-gutter: var(--grid-gap);
+
+    /* Page Grid */
+    --page-grid-gap: 0px;
+
+    /* Section Grid */
+    --section-grid-gap: var(--grid-gap);
+
+    /* Hero Grid */
+    --hero-grid-columns: 1;
+    --hero-grid-gap: 0px;
+}
+
+/* ==============================
+   VIEWPORT 2 — 480px – 767px
+   ============================== */
+
+@media (min-width: 480px) {
+    :root {
+        /* Layout */
+        --container-padding: 24px;
+        --section-padding: 56px;
+
+        /* Typography */
+        --font-size-h1: 3rem;
+
+        /* Header */
+        --header-height: 48px;
+
+        /* Hero — Typography */
+        --hero-location-size: 0.75rem;
+        --hero-title-size: clamp(4.25rem, 14vw, 6.5rem);
+        --hero-subtitle-size: 1.125rem;
+        --hero-cta-size: 0.875rem;
+
+        /* Hero — Spacing */
+        --hero-content-padding: 16px;
+        --hero-location-spacing: 6px;
+        --hero-title-spacing: 8px;
+        --hero-cta-spacing: 44px;
+
+        /* Hero — CTA */
+        --hero-cta-width: 225px;
+        --hero-cta-height: 41px;
+
+        /* Hero — Dimensions */
+        --hero-min-height: 580px;
+        --hero-content-padding: 16px;
+
+        /* Hero — Frame */
+        --hero-frame-inset-x: 18px;
+        --hero-frame-inset-y: 70px;
+        --hero-frame-width: 94%;
+
+        /* Hero — Background */
+        --hero-background-position: center 50%;
+    }
+}
+
+/* ==============================
+   VIEWPORT 3 — 768px – 1023px
+   ============================== */
+
+@media (min-width: 768px) {
+    :root {
+        /* Layout */
+        --container-padding: 32px;
+        --section-padding: 72px;
+        --grid-columns: 2;
+        --grid-gap: 24px;
+
+        /* Typography */
+        --font-size-h1: 4rem;
+        --font-size-h2: 2.5rem;
+
+        /* Header */
+        --header-height: 50px;
+
+        /* Hero — Typography */
+        --hero-location-size: 1rem;
+        --hero-title-size: clamp(6.5rem, 14.5vw, 8rem);
+        --hero-subtitle-size: 1.625rem;
+        --hero-cta-size: 0.8125rem;
+
+        /* Hero — Spacing */
+        --hero-content-padding: 24px;
+        --hero-location-spacing: 8px;
+        --hero-title-spacing: 16px;
+        --hero-cta-spacing: 40px;
+
+        /* Hero — Subtitle Decoration */
+        --hero-subtitle-line-width: 128px;
+        --hero-subtitle-line-gap: 16px;
+
+        /* Hero — CTA */
+        --hero-cta-width: 211px;
+        --hero-cta-height: 37px;
+
+        /* Hero — Dimensions */
+        --hero-min-height: 607px;
+        --hero-content-padding: 24px;
+
+        /* Hero — Frame */
+        --hero-frame-inset-x: 22px;
+        --hero-frame-inset-y: 64px;
+        --hero-frame-width: 94%;
+
+        /* Hero — Background */
+        --hero-background-position: center 55%;
+    }
+}
+
+/* ==============================
+   VIEWPORT 4 — 1024px – 1439px
+   ============================== */
+
+@media (min-width: 1024px) {
+    :root {
+        /* Layout */
+        --container-padding: 48px;
+        --section-padding: 96px;
+        --grid-columns: 3;
+        --grid-gap: 32px;
+
+        /* Typography */
+        --font-size-h1: 5rem;
+        --font-size-h2: 3rem;
+
+        /* Header */
+        --header-height: 45px;
+
+        /* Hero — Typography */
+        --hero-location-size: 1.25rem;
+        --hero-title-size: clamp(8rem, 11vw, 10rem);
+        --hero-subtitle-size: 1.875rem;
+        --hero-cta-size: 1rem;
+
+        /* Hero — Spacing */
+        --hero-content-padding: 32px;
+        --hero-content-offset: 12px;
+        --hero-location-spacing: 12px;
+        --hero-title-spacing: 20px;
+        --hero-cta-spacing: 48px;
+
+        /* Hero — Subtitle Decoration */
+        --hero-subtitle-line-width: 150px;
+        --hero-subtitle-line-gap: 20px;
+
+        /* Hero — CTA */
+        --hero-cta-width: 250px;
+        --hero-cta-height: 44px;
+
+        /* Hero — Dimensions */
+        --hero-min-height: 680px;
+        --hero-content-padding: 32px;
+
+        /* Hero — Frame */
+        --hero-frame-inset-x: 32px;
+        --hero-frame-inset-y: 72px;
+        --hero-frame-width: 80%;
+
+        /* Hero — Background */
+        --hero-background-position: center 55%;
+    }
+}
+
+/* ========================
+   VIEWPORT 5 — 1440px+
+   ========================= */
+
+@media (min-width: 1440px) {
+    :root {
+        /* Layout */
+        --container-padding: 64px;
+        --section-padding: 120px;
+        --grid-gap: 40px;
+
+        /* Typography */
+        --font-size-h1: 6rem;
+        --font-size-h2: 3.5rem;
+
+        /* Header */
+        --header-height: 44px;
+
+        /* Hero — Typography */
+        --hero-location-size: 1.5rem;
+        --hero-title-size: clamp(9rem, 10vw, 11rem);
+        --hero-subtitle-size: 2.25rem;
+        --hero-cta-size: 1.125rem;
+
+        /* Hero — Spacing */
+        --hero-content-padding: 40px;
+        --hero-content-offset: 18px;
+        --hero-location-spacing: 12px;
+        --hero-title-spacing: 24px;
+        --hero-cta-spacing: 56px;
+
+        /* Hero — Subtitle Decoration */
+        --hero-subtitle-line-width: 185px;
+        --hero-subtitle-line-gap: 20px;
+
+        /* Hero — CTA */
+        --hero-cta-width: 277px;
+        --hero-cta-height: 48px;
+
+        /* Hero — Dimensions */
+        --hero-min-height: clamp(680px, 41.33vw, 780px);
+        --hero-content-padding: 40px;
+
+        /* Hero — Frame */
+        --hero-frame-inset-x: 40px;
+        --hero-frame-inset-y: 73px;
+        --hero-frame-width: 65%;
+        --hero-frame-max-width: 1215px;
+
+        /* Hero — Background */
+        --hero-background-position: center 60%;
+    }
+}

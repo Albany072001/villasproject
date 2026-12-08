@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -0.1 2175.44545558 1423.3221257" preserveAspectRatio="none">
+<g fill="none" stroke="#fff">
+<rect x="2.5" y="2.4" width="2170.44545558" height="1418.3221257" stroke-width="5"/>
+<g stroke-width="2">
+<path d="M43.65 17.4 H2131.805 M2157.945 43.55 V1379.572 M2131.805 1405.722 H43.65 M17.5 1379.572 V43.55"/>
+<defs><path id="corner" d="M43.65 17.4 C43.11 28.77 34.13 30.6 30.09 30.0 C29.77 36.87 26.68 39.93 24.08 41.48 Q20 43.5 17.5 43.55 M17.5 17.4 C24.63 17.4 30.49 23.94 30.09 30 C23.04 30.41 17.5 24.55 17.5 17.4 Z"/></defs>
+<use href="#corner"/><use href="#corner" transform="translate(2175.44545558 0) scale(-1 1)"/><use href="#corner" transform="translate(0 1423.12212555) scale(1 -1)"/><use href="#corner" transform="translate(2175.44545558 1423.12212555) scale(-1 -1)"/>
+</g></g></svg>
