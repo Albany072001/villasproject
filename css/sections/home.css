@@ -1,0 +1,306 @@
+/* ========================================
+   HOME SECTION
+   ======================================== */
+
+.hero {
+    position: relative;
+    isolation: isolate;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        min(
+            var(--hero-frame-width),
+            var(--hero-frame-max-width),
+            calc(100% - var(--hero-frame-inset-x) * 2)
+        )
+        minmax(0, 1fr);
+
+    grid-template-rows:
+        var(--hero-frame-inset-y)
+        minmax(auto, 1fr)
+        var(--hero-frame-inset-y);
+
+    grid-template-areas:
+        "top-left    top    top-right"
+        "left       frame  right"
+        "bottom-left bottom bottom-right";
+
+    width: 100%;
+    min-width: 0;
+    min-height: var(--hero-min-height);
+
+    padding: 0;
+    overflow: hidden;
+
+    background-color: var(--color-black);
+    color: var(--color-white);
+}
+
+/* Background photography */
+
+.hero-background {
+    grid-area: 1 / 1 / -1 / -1;
+    align-self: stretch;
+    justify-self: stretch;
+    min-width: 0;
+    min-height: 0;
+    z-index: var(--z-base);
+    background-image: url("../../assets/images/hero-villa.jpg");
+    background-position: var(--hero-background-position);
+    background-repeat: no-repeat;
+    background-size: cover;
+    pointer-events: none;
+}
+
+/* Overlay */
+
+.hero-overlay {
+    grid-area: 1 / 1 / -1 / -1;
+    align-self: stretch;
+    justify-self: stretch;
+    z-index: 1;
+    background-color: rgb(0 0 0 / var(--hero-overlay-opacity));
+    pointer-events: none;
+}
+
+/* Decorative frame */
+
+.hero::after {
+    content: "";
+
+    grid-area: frame;
+
+    align-self: stretch;
+    justify-self: stretch;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+
+    margin: 0;
+
+    background-image:
+        url("../../assets/svg/decorative-frame.svg");
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+
+    z-index: var(--z-overlay);
+
+    pointer-events: none;
+}
+
+/* Content */
+
+.hero-content {
+    grid-area: frame;
+
+    position: relative;
+    z-index: 2;
+
+    display: grid;
+
+    grid-template-columns: minmax(0, 1fr);
+
+    grid-template-rows:
+        auto
+        auto
+        auto
+        auto;
+
+    grid-template-areas:
+        "location"
+        "title"
+        "subtitle"
+        "actions";
+
+    align-self: center;
+    justify-self: center;
+
+    align-content: center;
+    justify-items: center;
+
+    width: 100%;
+    min-width: 0;
+    max-width: var(--hero-content-max-width);
+
+    padding-inline: var(--hero-content-padding);
+    padding-block: var(--space-lg);
+
+    gap: var(--hero-grid-gap);
+
+    top: var(--hero-content-offset);
+
+    text-align: center;
+}
+
+/* Location */
+
+.hero-location {
+    position: relative;
+    margin: 0;
+    margin-bottom: var(--hero-location-spacing);
+    font-family: var(--font-heading);
+    font-size: var(--hero-location-size);
+    font-weight: var(--hero-location-weight);
+    line-height: var(--hero-location-line-height);
+    letter-spacing: var(--letter-spacing-normal);
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--color-white);
+}
+
+/* Main heading */
+
+.hero-title {
+    position: relative;
+    margin: 0;
+    margin-bottom: var(--hero-title-spacing);
+    font-family: var(--font-display);
+    font-size: var(--hero-title-size);
+    font-weight: var(--hero-title-weight);
+    line-height: var(--hero-title-line-height);
+    letter-spacing: var(--letter-spacing-normal);
+    font-synthesis: none;
+    text-align: center;
+    text-wrap: nowrap;
+    color: var(--color-white);
+}
+
+/* Subtitle */
+
+.hero-subtitle {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    margin: 0;
+    font-family: var(--font-heading);
+    font-size: var(--hero-subtitle-size);
+    font-weight: var(--hero-subtitle-weight);
+    line-height: var(--hero-subtitle-line-height);
+    letter-spacing: var(--letter-spacing-normal);
+    text-align: center;
+    color: var(--color-white);
+}
+
+/* Subtitle text container */
+
+.hero-subtitle-text {
+    display: inline-block;
+    white-space: nowrap;
+    font: inherit;
+    color: inherit;
+}
+
+/* Subtitle decoration */
+
+.hero-subtitle::before,
+.hero-subtitle::after {
+    content: "";
+    display: none;
+    flex-shrink: 0;
+    width: var(--hero-subtitle-line-width);
+    height: var(--hero-subtitle-line-height-decoration);
+    background-color: currentColor;
+    pointer-events: none;
+}
+/* Booking CTA */
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-top: var(--hero-cta-spacing);
+}
+
+.hero-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--hero-cta-width);
+    max-width: 100%;
+    min-height: var(--hero-cta-height);
+    padding: var(--hero-cta-padding-y) var(--hero-cta-padding-x);
+    border: none;
+    border-radius: 0;
+    font-family: var(--font-body);
+    font-size: var(--hero-cta-size);
+    font-weight: var(--hero-cta-weight);
+    line-height: var(--hero-cta-line-height);
+    letter-spacing: var(--letter-spacing-normal);
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: none;
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    cursor: pointer;
+    transition: background-color var(--transition-normal), color var(--transition-normal);
+}
+
+/* ========================================
+   CTA INTERACTION STATES
+   ======================================== */
+
+@media (hover: hover) {
+    .hero-cta:hover {
+        background-color: var(--color-secondary);
+    }
+}
+
+.hero-cta:focus-visible {
+    outline: 2px solid var(--color-white);
+    outline-offset: 4px;
+}
+
+/* ========================================
+   VIEWPORT 2 — LARGE MOBILE
+   ======================================== */
+
+@media (min-width: 480px) {
+
+    /* Responsive values inherited from variables.css */
+
+}
+
+/* ========================================
+   VIEWPORT 3 — TABLET
+   ======================================== */
+
+@media (min-width: 768px) {
+
+    .hero-subtitle {
+        gap: var(--hero-subtitle-line-gap);
+    }
+
+    .hero-subtitle::before,
+    .hero-subtitle::after {
+        display: block;
+    }
+
+}
+
+/* ========================================
+   VIEWPORT 4 — DESKTOP
+   ======================================== */
+
+@media (min-width: 1024px) {
+
+    /* Responsive values inherited from variables.css */
+
+}
+
+/* ========================================
+   VIEWPORT 5 — LARGE DESKTOP
+   ======================================== */
+
+@media (min-width: 1440px) {
+
+    /* Responsive values inherited from variables.css */
+
+}
