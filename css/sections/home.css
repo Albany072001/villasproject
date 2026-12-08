@@ -145,8 +145,8 @@
     margin-bottom: var(--hero-location-spacing);
     font-family: var(--font-heading);
     font-size: var(--hero-location-size);
-    font-weight: var(--hero-location-weight);
-    line-height: var(--hero-location-line-height);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-normal);
     letter-spacing: var(--letter-spacing-normal);
     text-transform: uppercase;
     text-align: center;
@@ -161,8 +161,8 @@
     margin-bottom: var(--hero-title-spacing);
     font-family: var(--font-display);
     font-size: var(--hero-title-size);
-    font-weight: var(--hero-title-weight);
-    line-height: var(--hero-title-line-height);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-none);
     letter-spacing: var(--letter-spacing-normal);
     font-synthesis: none;
     text-align: center;
@@ -181,8 +181,8 @@
     margin: 0;
     font-family: var(--font-heading);
     font-size: var(--hero-subtitle-size);
-    font-weight: var(--hero-subtitle-weight);
-    line-height: var(--hero-subtitle-line-height);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-snug);
     letter-spacing: var(--letter-spacing-normal);
     text-align: center;
     color: var(--color-white);
@@ -232,7 +232,7 @@
     font-family: var(--font-body);
     font-size: var(--hero-cta-size);
     font-weight: var(--hero-cta-weight);
-    line-height: var(--hero-cta-line-height);
+    line-height: var(--line-height-normal);
     letter-spacing: var(--letter-spacing-normal);
     text-align: center;
     text-transform: uppercase;
