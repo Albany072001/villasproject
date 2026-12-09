@@ -28,8 +28,6 @@
    ================= */
 
 .villas-title {
-    --animation-duration: 800ms;
-    --animation-delay: 0ms;
     margin: 0;
     font-family: var(--font-heading);
     font-size: var(--font-size-h3);
@@ -72,8 +70,6 @@
    ======================= */
 
 .villa-image {
-    --animation-duration: 1000ms;
-    --animation-easing: ease-out;
     display: block;
     width: 100%;
     aspect-ratio: 262 / 323;
@@ -146,9 +142,6 @@
 }
 
 .villas-featured-title {
-    --animation-duration: 1200ms;
-    --animation-steps: 12;
-    --animation-delay: 200ms;
     margin: 0 0 var(--space-xl);
     font-family: var(--font-heading);
     font-size: clamp(
@@ -162,8 +155,6 @@
 }
 
 .villas-featured-divider {
-    --animation-duration: 600ms;
-    --animation-delay: 1400ms;
     width: 42%;
     max-width: 175px;
     height: 0;
@@ -192,6 +183,31 @@
     aspect-ratio: 650 / 730;
     object-fit: cover;
     object-position: center;
+}
+
+/* ==========================================
+    Effects are defined in animations.css.
+   ========================================== */
+
+.villas-title {
+    --animation-duration: 800ms;
+    --animation-delay: 0ms;
+}
+
+.villa-image {
+    --animation-duration: 1000ms;
+    --animation-easing: ease-out;
+}
+
+.villas-featured-title {
+    --animation-duration: 1200ms;
+    --animation-steps: 12;
+    --animation-delay: 200ms;
+}
+
+.villas-featured-divider {
+    --animation-duration: 600ms;
+    --animation-delay: 1400ms;
 }
 
 .villas-featured-img {

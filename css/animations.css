@@ -1,6 +1,8 @@
-/* ====================
-   GLOBAL KEYFRAMES
-   ===================== */
+/* ==========================================
+   01 — GLOBAL ANIMATION KEYFRAMES
+   ========================================== */
+
+/* Fade In */
 
 @keyframes fade-in {
     from {
@@ -11,6 +13,8 @@
         opacity: 1;
     }
 }
+
+/* Fade Up */
 
 @keyframes fade-up {
     from {
@@ -24,6 +28,8 @@
     }
 }
 
+/* Scale In */
+
 @keyframes scale-in {
     from {
         opacity: 0;
@@ -36,52 +42,7 @@
     }
 }
 
-/* ============================
-   REUSABLE ANIMATION CLASSES
-   ============================= */
-
-/* ============================
-   REUSABLE ANIMATION CLASSES
-   ============================= */
-
-.animate-fade-in {
-    animation:
-        fade-in
-        var(--animation-duration, 600ms)
-        var(--animation-easing, ease)
-        var(--animation-delay, 0ms)
-        both;
-}
-
-.animate-fade-up {
-    animation:
-        fade-up
-        var(--animation-duration, 600ms)
-        var(--animation-easing, ease)
-        var(--animation-delay, 0ms)
-        both;
-}
-
-.animate-scale-in {
-    animation:
-        scale-in
-        var(--animation-duration, 600ms)
-        var(--animation-easing, ease)
-        var(--animation-delay, 0ms)
-        both;
-}
-
-/* ==================================
-   HERO — LOCATION REVEAL ANIMATION 
-   =================================== */
-
-.animate-location {
-    animation: fade-in 500ms ease-out 100ms both;
-}
-
-/* ======================================
-   HERO — SUBTITLE TYPEWRITER ANIMATION 
-   ======================================*/
+/* Typewriter Reveal */
 
 @keyframes subtitle-reveal {
     from {
@@ -93,18 +54,7 @@
     }
 }
 
-.animate-subtitle .hero-subtitle-text {
-    animation:
-        subtitle-reveal
-        1300ms
-        steps(21, end)
-        550ms
-        both;
-}
-
-/* ===============================
-   HERO — DECORATIVE LINE REVEAL
-   =============================== */
+/* Decorative Line Reveal */
 
 @keyframes subtitle-line-reveal {
     from {
@@ -118,27 +68,7 @@
     }
 }
 
-.animate-subtitle::before,
-.animate-subtitle::after {
-    animation:
-        subtitle-line-reveal
-        500ms
-        ease-out
-        100ms
-        both;
-}
-
-.animate-subtitle::before {
-    transform-origin: left center;
-}
-
-.animate-subtitle::after {
-    transform-origin: left center;
-}
-
-/* ============================
-   HERO — BOOKING CTA REVEAL
-   ============================*/
+/* Legacy CTA Reveal — retained for existing references */
 
 @keyframes cta-reveal {
     0% {
@@ -150,13 +80,145 @@
     }
 }
 
-.animate-cta {
-    animation: cta-reveal 2000ms ease-out 200ms both;
+
+/* ==========================================
+   02 — REUSABLE ANIMATION CLASSES
+   ========================================== */
+
+/* Fade In */
+
+.animate-fade-in {
+    animation:
+        fade-in
+        var(--animation-duration, 600ms)
+        var(--animation-easing, ease)
+        var(--animation-delay, 0ms)
+        both;
 }
 
-/* ================
-   ACCESSIBILITY 
-   ================*/
+/* Fade Up */
+
+.animate-fade-up {
+    animation:
+        fade-up
+        var(--animation-duration, 600ms)
+        var(--animation-easing, ease)
+        var(--animation-delay, 0ms)
+        both;
+}
+
+/* Scale In */
+
+.animate-scale-in {
+    animation:
+        scale-in
+        var(--animation-duration, 600ms)
+        var(--animation-easing, ease)
+        var(--animation-delay, 0ms)
+        both;
+}
+
+/* Typewriter Reveal */
+
+.animate-typewriter {
+    animation:
+        subtitle-reveal
+        var(--animation-duration, 1300ms)
+        steps(var(--animation-steps, 12), end)
+        var(--animation-delay, 0ms)
+        both;
+}
+
+/* Decorative Line Reveal */
+
+.animate-line-reveal {
+    transform-origin: left center;
+
+    animation:
+        subtitle-line-reveal
+        var(--animation-duration, 500ms)
+        var(--animation-easing, ease-out)
+        var(--animation-delay, 0ms)
+        both;
+}
+
+
+/* ==========================================
+   03 — SECTION-SPECIFIC ANIMATIONS
+   ========================================== */
+
+/* ------------------------------------------
+   INDEX.HTML / SECTION 01 — HOME (HERO)
+   ------------------------------------------ */
+
+/* Location Reveal */
+
+.animate-location {
+    animation:
+        fade-in
+        500ms
+        ease-out
+        100ms
+        both;
+}
+
+/* Subtitle Typewriter Reveal */
+
+.animate-subtitle .hero-subtitle-text {
+    animation:
+        subtitle-reveal
+        1300ms
+        steps(21, end)
+        550ms
+        both;
+}
+
+/* Subtitle Decorative Lines */
+
+.animate-subtitle::before,
+.animate-subtitle::after {
+    animation:
+        subtitle-line-reveal
+        500ms
+        ease-out
+        100ms
+        both;
+}
+
+.animate-subtitle::before,
+.animate-subtitle::after {
+    transform-origin: left center;
+}
+
+/* Booking CTA Reveal — legacy keyframe retained */
+
+.animate-cta {
+    animation:
+        cta-reveal
+        2000ms
+        ease-out
+        200ms
+        both;
+}
+
+
+/* ------------------------------------------
+   INDEX.HTML / SECTION 02 — ABOUT
+   Uses global .animate-fade-in; no local rules.
+   ------------------------------------------ */
+
+/* ------------------------------------------
+   INDEX.HTML / SECTION 03 — VILLAS
+   Uses global fade-in, typewriter and line reveal.
+   Timing configuration lives in villas.css.
+   ------------------------------------------ */
+
+/* INDEX.HTML / SECTIONS 04–06 — OFFERS, TESTIMONIALS,
+   CONTACT AND FOOTER: no animation rules yet. */
+
+/* ==========================================
+   04 — ACCESSIBILITY
+   ========================================== */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -170,6 +232,8 @@
         scroll-behavior: auto !important;
     }
 
+    /* Reusable and Section-Specific Animations */
+
     .animate-location,
     .animate-subtitle,
     .animate-subtitle .hero-subtitle-text,
@@ -178,7 +242,9 @@
     .animate-cta,
     .animate-fade-in,
     .animate-fade-up,
-    .animate-scale-in {
+    .animate-scale-in,
+    .animate-typewriter,
+    .animate-line-reveal {
         animation: none !important;
         opacity: 1;
         transform: none;
