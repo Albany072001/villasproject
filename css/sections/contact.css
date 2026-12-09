@@ -51,3 +51,63 @@
     align-items: start;
     gap: calc(var(--grid-gap) + var(--space-xs));
 }
+
+/* ========================
+   INDIVIDUAL VILLA CARD
+   ========================*/
+
+.villa-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    width: 100%;
+    max-width: 262px;
+    gap: calc(var(--space-sm) + var(--space-xs));
+    text-align: center;
+}
+
+/* ======================
+   ARCHED VILLA IMAGE
+   ======================= */
+
+.villa-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 262 / 323;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50% 50% 0 0 / 40.56% 40.56% 0 0;
+}
+
+/* =====================
+   VILLA INFORMATION
+   ===================== */
+
+.villa-info {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    gap: var(--space-xs);
+}
+
+.villa-title {
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-tight);
+}
+
+.villa-price {
+    margin: 0;
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-snug);
+}
+
+.villa-details {
+    margin: 0;
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-snug);
+}
