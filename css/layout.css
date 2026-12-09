@@ -16,6 +16,7 @@
 
 .section {
     padding-block: var(--section-padding);
+    scroll-margin-top: var(--header-height);
 }
 
 .grid {
@@ -26,7 +27,7 @@
 
     align-content: start;
     align-items: start;
-
+    padding-top: var(--header-height);
     gap: var(--page-grid-gap);
 
     min-width: 0;
