@@ -185,6 +185,50 @@
     object-position: center;
 }
 
+/* ===================================
+    SECOND PART OF THE VILLAS SECTION
+   ===================================*/
+
+
+.villas-gallery {
+    grid-column: 1 / -1;
+    width: 100%;
+
+    background-color: #b197ab;
+    color: #fff8ed;
+
+    padding-block: 2.5rem;
+}
+
+.villas-gallery > .container {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3rem;
+}
+
+.villa-gallery-item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    margin: 0;
+}
+
+.villa-gallery-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 573 / 521;
+    object-fit: cover;
+    object-position: center bottom;
+}
+
+.villa-gallery-caption {
+    margin: 0;
+    text-align: center;
+    font-size: var(--font-size-lg);
+    line-height: var(--line-height-loose);
+    color: var(--color-white);
+}
+
 /* ==========================================
     Effects are defined in animations.css.
    ========================================== */
@@ -256,6 +300,23 @@
     .villas-featured-title {
         font-size: var(--font-size-h1);
     }
+
+    /* Villas Gallery */
+    .villas-gallery {
+        padding-block: 2.75rem;
+    }
+
+    .villas-gallery > .container {
+        gap: 3.25rem;
+    }
+
+    .villa-gallery-item {
+        gap: 1.75rem;
+    }
+
+    .villa-gallery-caption {
+        padding-inline: 1rem;
+    }
 }
 
 /* =============================
@@ -298,6 +359,37 @@
 
         margin-bottom:
             calc(var(--space-xl) - var(--space-md));
+    }
+
+    /* Villas Gallery */
+    .villas-gallery {
+        padding-block: 3rem;
+    }
+
+    .villas-gallery > .container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: clamp(2rem, 5vw, 4rem);
+        row-gap: 0;
+        align-items: start;
+    }
+
+    .villa-gallery-item {
+        gap: 2rem;
+        align-content: start;
+    }
+
+    .villa-gallery-caption {
+        font-size: var(--font-size-sm);
+        padding-inline: 4%;
+    }
+
+    .villa-gallery-item:nth-child(2) .villa-gallery-caption {
+        order: 1;
+        text-align: center;
+    }
+
+    .villa-gallery-item:nth-child(2) .villa-gallery-image {
+        order: 2;
     }
 }
 
@@ -365,6 +457,25 @@
         font-size: var(--font-size-lg);
         line-height: var(--line-height-normal);
     }
+
+    /* Villas Gallery */
+    .villas-gallery {
+        padding-block: 3rem;
+    }
+
+    .villas-gallery > .container {
+        column-gap: clamp(3rem, 6vw, 5.875rem);
+    }
+
+    .villa-gallery-item {
+        gap: clamp(2rem, 3vw, 3rem);
+    }
+
+    .villa-gallery-caption {
+        font-size: var(--font-size-lg);
+        line-height: var(--line-height-normal);
+        padding-inline: 6%;
+    }
 }
 
 /* ======================
@@ -385,5 +496,24 @@
 
     .villas-featured-descriptions {
         font-size: var(--font-size-xl);
+    }
+
+    /* Villas Gallery */
+    .villas-gallery {
+        padding-block: 3.125rem 2.75rem;
+    }
+
+    .villas-gallery > .container {
+        column-gap: 5.875rem;
+    }
+
+    .villa-gallery-item {
+        gap: 4.25rem;
+    }
+
+    .villa-gallery-caption {
+        font-size: 1.0625rem;
+        line-height: 1.45;
+        padding-inline: 8%;
     }
 }
