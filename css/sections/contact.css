@@ -1,0 +1,53 @@
+.villas {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    background-color: var(--header-background);
+    color: var(--color-background-secondary);
+    font-family: var(--font-body);
+    padding-block: var(--space-lg) 0;
+}
+
+/* =====================
+   SECTION CONTAINER
+   ======================*/
+
+.villas > .container {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: repeat(3, auto);
+    width: 100%;
+    max-width: var(--container-max-width);
+    margin-inline: auto;
+    padding-inline: var(--container-padding);
+    box-sizing: border-box;
+    gap: calc(var(--space-lg) - var(--space-xs));
+}
+
+/* =================
+   SECTION TITLE
+   ================= */
+
+.villas-title {
+    margin: 0;
+    font-family: var(--font-heading);
+    font-size: var(--font-size-h3);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-tight);
+
+    text-align: center;
+}
+
+/* ======================
+   VILLA OPTIONS GRID
+   ======================= */
+
+.villas-options {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    max-width: 1102px;
+    justify-self: center;
+    justify-items: center;
+    align-items: start;
+    gap: calc(var(--grid-gap) + var(--space-xs));
+}
