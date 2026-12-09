@@ -40,16 +40,35 @@
    REUSABLE ANIMATION CLASSES
    ============================= */
 
+/* ============================
+   REUSABLE ANIMATION CLASSES
+   ============================= */
+
 .animate-fade-in {
-    animation: fade-in 600ms ease both;
+    animation:
+        fade-in
+        var(--animation-duration, 600ms)
+        var(--animation-easing, ease)
+        var(--animation-delay, 0ms)
+        both;
 }
 
 .animate-fade-up {
-    animation: fade-up 600ms ease both;
+    animation:
+        fade-up
+        var(--animation-duration, 600ms)
+        var(--animation-easing, ease)
+        var(--animation-delay, 0ms)
+        both;
 }
 
 .animate-scale-in {
-    animation: scale-in 600ms ease both;
+    animation:
+        scale-in
+        var(--animation-duration, 600ms)
+        var(--animation-easing, ease)
+        var(--animation-delay, 0ms)
+        both;
 }
 
 /* ==================================
@@ -156,11 +175,13 @@
     .animate-subtitle .hero-subtitle-text,
     .animate-subtitle::before,
     .animate-subtitle::after,
-    .animate-cta {
+    .animate-cta,
+    .animate-fade-in,
+    .animate-fade-up,
+    .animate-scale-in {
         animation: none !important;
         opacity: 1;
         transform: none;
         clip-path: none;
     }
-
 }
