@@ -37,3 +37,85 @@
     font-weight: var(--font-weight-regular);
     line-height: var(--line-height-tight);
 }
+
+/* ====================
+   ILLUSTRATION GRID
+   ====================*/
+
+.about-illustrations {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: 
+        "palm-left villa-left"
+        "hotel hotel"
+        "villa-right villa-right"
+        "palm-right palm-right";
+
+    align-items: end;
+    justify-items: center;
+    column-gap: var(--space-md);
+    row-gap: var(--space-md);
+    width: 100%;
+}
+    
+/* Individual illustration containers */
+
+.about-illustration {
+    display: grid;
+    align-items: end;
+    justify-items: center;
+    width: 100%;
+    min-width: 0;
+}
+
+.about-illustration img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Individual illustration positioning */
+
+.about-palm-left {
+    grid-area: palm-left;
+    max-width: 145px;
+}
+
+.about-villa-left {
+    grid-area: villa-left;
+    max-width: 170px;
+}
+
+.about-hotel {
+    grid-area: hotel;
+    max-width: 250px;
+}
+
+.about-villa-right {
+    grid-area: villa-right;
+    max-width: 135px;
+}
+
+.about-palm-right {
+    grid-area: palm-right;
+    max-width: 145px;
+}
+
+/* Description Section */
+
+.about-description {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: 1150px;
+    font-family: var(--font-body);
+    font-size: 0.9375rem;
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-normal);
+    text-align: center;
+}
+
+.about-description span {
+    display: inline;
+}
