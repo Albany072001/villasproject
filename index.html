@@ -1,203 +1,180 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Broward Villas</title>
-    <meta name="description"
-          content="Discover Broward Villas, a countryside getaway in Fort Lauderdale.">
+    <meta name="description" content="Discover Broward Villas, a countryside getaway in Fort Lauderdale.">
 
     <link rel="icon" href="./assets/icons/hotel.ico">
-    <link rel="apple-touch-icon" href="./assets/icons/hotel-icon.png">
-
+    <link rel="apple-touch-icon" href="./assets/icons/hotel-icon.png"> <!-- Apple touch icon for iOS devices -->
     <link rel="stylesheet" href="./css/main.css">
 
     <script src="./js/navigation-bar.js" defer></script>
 </head>
 
-<body class="site-grid">
-    <header id="header" class="site-header">
+    <body class="site-grid">
+        <header id="header" class="site-header">
 
-        <nav class="navbar" aria-label="Main navigation">
+            <nav class="navbar" aria-label="Main navigation">
 
-            <button class="navbar-toggle"
-                    type="button"
-                    aria-label="Toggle navigation"
-                    aria-expanded="false"
-                    aria-controls="navigation-menu">
+                <button class="navbar-toggle" type="button"aria-label="Toggle navigation" aria-expanded="false" aria-controls="navigation-menu">
+                    <span class="navbar-toggle-line"></span>
+                    <span class="navbar-toggle-line"></span>
+                    <span class="navbar-toggle-line"></span>
+                </button>
 
-                <span class="navbar-toggle-line"></span>
-                <span class="navbar-toggle-line"></span>
-                <span class="navbar-toggle-line"></span>
+                <ul id="navigation-menu" class="navbar-menu">
+                    <li class="navbar-item">
+                        <a href="#home" class="navbar-link">Home</a>
+                    </li>
 
-            </button>
+                    <li class="navbar-item">
+                        <a href="#about" class="navbar-link">About</a>
+                    </li>
 
-            <ul id="navigation-menu" class="navbar-menu">
+                    <li class="navbar-item">
+                        <a href="#villas" class="navbar-link">Villas</a>
+                    </li>
 
-                <li class="navbar-item">
-                    <a href="#home" class="navbar-link">Home</a>
-                </li>
+                    <li class="navbar-item">
+                        <a href="#offers" class="navbar-link">Offers</a>
+                    </li>
 
-                <li class="navbar-item">
-                    <a href="#about" class="navbar-link">About</a>
-                </li>
+                    <li class="navbar-item">
+                        <a href="#testimonials" class="navbar-link">
+                            Testimonials
+                        </a>
+                    </li>
 
-                <li class="navbar-item">
-                    <a href="#villas" class="navbar-link">Villas</a>
-                </li>
+                    <li class="navbar-item">
+                        <a href="#contact" class="navbar-link">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
 
-                <li class="navbar-item">
-                    <a href="#offers" class="navbar-link">Offers</a>
-                </li>
+        <!-- MAIN PAGE GRID -->
+        <main id="main-content" class="page-grid">
 
-                <li class="navbar-item">
-                    <a href="#testimonials" class="navbar-link">
-                        Testimonials
-                    </a>
-                </li>
+            <!-- SECTION 01 — HOME -->
+            <section id="home" class="section section--full hero" aria-labelledby="hero-title">
+                <div class="hero-background" aria-hidden="true"></div>
+                <div class="hero-overlay" aria-hidden="true"></div>
 
-                <li class="navbar-item">
-                    <a href="#contact" class="navbar-link">Contact</a>
-                </li>
+                <div class="hero-content">
+                    <p class="hero-location animate-location">
+                        Fort Lauderdale
+                    </p>
 
-            </ul>
+                    <h1 id="hero-title" class="hero-title">
+                        Broward Villas
+                    </h1>
 
-        </nav>
+                    <p class="hero-subtitle animate-subtitle">
+                        <span class="hero-subtitle-text">
+                            A Countryside Getaway
+                        </span>
+                    </p>
 
-    </header>
+                    <div class="hero-actions">
 
-    <!-- ========================================
-         MAIN PAGE GRID
-         ======================================== -->
-
-    <main id="main-content" class="page-grid">
-
-
-        <!-- SECTION 01 — HOME -->
-
-        <section id="home"
-                 class="section section--full hero"
-                 aria-labelledby="hero-title">
-
-            <div class="hero-background"
-                 aria-hidden="true"></div>
-
-            <div class="hero-overlay"
-                 aria-hidden="true"></div>
-
-            <div class="hero-content">
-
-                <p class="hero-location animate-location">
-                    Fort Lauderdale
-                </p>
-
-                <h1 id="hero-title" class="hero-title">
-                    Broward Villas
-                </h1>
-
-                <p class="hero-subtitle animate-subtitle">
-
-                    <span class="hero-subtitle-text">
-                        A Countryside Getaway
-                    </span>
-
-                </p>
-
-                <div class="hero-actions">
-
-                    <a href="#contact"
-                       class="btn btn--primary hero-cta animate-cta">
-                        Book Your Stay Now
-                    </a>
-
+                        <a href="#contact"
+                        class="btn btn--primary hero-cta animate-cta">
+                            Book Your Stay Now
+                        </a>
+                    </div>
                 </div>
+            </section>
 
-            </div>
+            <!-- SECTION 02 — ABOUT -->
+            <section id="about" class="section about">
+                <div class="section-grid container about-grid">
+                    <!-- Heading section -->
+                    <h2 class="about-title">
+                        Experience a serene retreat surrounded
+                        by nature and grandeur.
+                    </h2>
 
-        </section>
+                    <!-- Decorative illustrations -->
+                    <div class="about-illustrations" data-scroll-reveal>
+                        <!-- Left palm tree -->
+                        <div class="about-illustration about-palm-left">
+                            <img src="./assets/svg/palm-tree.svg" alt="palm tree left-side" aria-hidden="true">
+                        </div>
+                    
+                        <!-- Left Villa -->
+                        <div class="about-illustration about-villa-left">
+                            <img src="./assets/svg/cabin-1.svg" alt="villa cabin 1" aria-hidden="true">
+                        </div>   
 
+                        <!-- Main hotel -->
+                        <div class="about-illustration about-hotel">
+                            <img src="./assets/svg/villa.svg" alt="villa hotel" aria-hidden="true">
+                        </div>
 
-        <!-- SECTION 02 — ABOUT -->
+                        <!-- Right Villa -->
+                         <div class="about-illustration about-villa-right">
+                            <img src="./assets/svg/cabin-2.svg" alt="villa cabin 2" aria-hidden="true">
+                         </div>
+                        
+                        <!-- Right Palm Tree-->
+                        <div class="about-illustration about-palm-right">
+                            <img src="./assets/svg/palm-tree.svg" alt="palm tree right-side" aria-hidden="true">
+                        </div>
+                    </div> 
+                    
+                    <!-- Description Section -->
+                     <p class="about-description">
+                        <span>
+                            What’s special about your product, service, or company?
+                            Use this space to highlight the things that set you apart
+                        </span> 
+                        <span>
+                            from your competition, whether it’s a special
+                            feature, a unique philosophy, or awards and recognition
+                        </span>
+                        <span>
+                            that you have received. Think of this as your elevator
+                            pitch to get the reader’s attention.
+                        </span>
+                     </p>
+                </div>
+            </section>
 
-        <section id="about"
-                 class="section about"
-                 hidden>
+            <!-- SECTION 03 — VILLAS -->
+            <section id="villas" class="section villas" hidden>
+                <div class="section-grid container">
+                </div>
+            </section>
 
+            <!-- SECTION 04 — OFFERS -->
+            <section id="offers" class="section offers" hidden>
+                <div class="section-grid container">
+                    <!-- Offers content -->
+                </div>
+            </section>
+
+            <!-- SECTION 05 — TESTIMONIALS -->
+            <section id="testimonials" class="section testimonials" hidden>
+                <div class="section-grid container">
+                    <!-- Testimonials content -->
+                </div>
+            </section>
+
+            <!-- SECTION 06 — CONTACT -->
+            <section id="contact" class="section contact" hidden>
+                <div class="section-grid container">
+                    <!-- Contact content -->
+                </div>
+            </section>
+        </main>
+
+        <!--FOOTER -->
+        <footer id="footer" class="site-footer" hidden>
             <div class="section-grid container">
-                <!-- About content -->
+                <!-- Footer content -->
             </div>
-
-        </section>
-
-
-        <!-- SECTION 03 — VILLAS -->
-
-        <section id="villas"
-                 class="section villas"
-                 hidden>
-
-            <div class="section-grid container">
-                <!-- Villas content -->
-            </div>
-
-        </section>
-
-
-        <!-- SECTION 04 — OFFERS -->
-
-        <section id="offers"
-                 class="section offers"
-                 hidden>
-
-            <div class="section-grid container">
-                <!-- Offers content -->
-            </div>
-
-        </section>
-
-
-        <!-- SECTION 05 — TESTIMONIALS -->
-
-        <section id="testimonials"
-                 class="section testimonials"
-                 hidden>
-
-            <div class="section-grid container">
-                <!-- Testimonials content -->
-            </div>
-
-        </section>
-
-
-        <!-- SECTION 06 — CONTACT -->
-
-        <section id="contact"
-                 class="section contact"
-                 hidden>
-
-            <div class="section-grid container">
-                <!-- Contact content -->
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- ========================================
-         FOOTER
-         ======================================== -->
-
-    <footer id="footer" class="site-footer" hidden>
-
-        <div class="section-grid container">
-            <!-- Footer content -->
-        </div>
-
-    </footer>
-
-</body>
-
+        </footer>
+    </body>
 </html>

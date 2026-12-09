@@ -36,10 +36,9 @@
     }
 }
 
-
-/* ========================================
+/* ============================
    REUSABLE ANIMATION CLASSES
-   ======================================== */
+   ============================= */
 
 .animate-fade-in {
     animation: fade-in 600ms ease both;
@@ -53,19 +52,17 @@
     animation: scale-in 600ms ease both;
 }
 
-
-/* ========================================
-   HERO — LOCATION REVEAL
-   ======================================== */
+/* ==================================
+   HERO — LOCATION REVEAL ANIMATION 
+   =================================== */
 
 .animate-location {
     animation: fade-in 500ms ease-out 100ms both;
 }
 
-
-/* ========================================
-   HERO — SUBTITLE TYPEWRITER
-   ======================================== */
+/* ======================================
+   HERO — SUBTITLE TYPEWRITER ANIMATION 
+   ======================================*/
 
 @keyframes subtitle-reveal {
     from {
@@ -86,10 +83,9 @@
         both;
 }
 
-
-/* ========================================
+/* ===============================
    HERO — DECORATIVE LINE REVEAL
-   ======================================== */
+   =============================== */
 
 @keyframes subtitle-line-reveal {
     from {
@@ -121,10 +117,9 @@
     transform-origin: left center;
 }
 
-
-/* ========================================
+/* ============================
    HERO — BOOKING CTA REVEAL
-   ======================================== */
+   ============================*/
 
 @keyframes cta-reveal {
     0% {
@@ -140,10 +135,9 @@
     animation: cta-reveal 2000ms ease-out 200ms both;
 }
 
-
-/* ========================================
-   ACCESSIBILITY — REDUCED MOTION
-   ======================================== */
+/* ================
+   ACCESSIBILITY 
+   ================*/
 
 @media (prefers-reduced-motion: reduce) {
 

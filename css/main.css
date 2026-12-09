@@ -1,4 +1,6 @@
-
+/*===============================
+   CONNECTS ALL THE STYLESHEETS
+=================================*/
 @layer reset, variables, base, layout, sections, animations;
 
 /* Foundation */

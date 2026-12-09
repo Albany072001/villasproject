@@ -9,9 +9,11 @@
     --color-primary: #af96ac;
     --color-secondary: #73577e;
     --color-background: #ffffff;
+    --color-background-secondary: #602961;;
     --color-text: #242424;
     --color-white: #ffffff;
     --color-black: #000000;
+    --header-nav-color: #2c3e50;
 
     /* Typography */
     --font-body: Arial, sans-serif;
@@ -78,20 +80,23 @@
     --header-background: #fcf7ec;
     --header-icon-color: #616773;
 
+    /* Header Menu Toggle */
+    --header-toggle-size: 44px;
+    --header-toggle-line-width: 14px;
+    --header-toggle-line-height: 1.5px;
+    --header-toggle-line-gap: 4px;
+    
     /* Hero — Dimensions */
-
     --hero-min-height: 557px;
     --hero-content-max-width: 1200px;
     --hero-content-padding: 12px;
     --hero-content-offset: 0px;
 
     /* Hero — Background */
-
     --hero-overlay-opacity: 0.25;
     --hero-background-position: center 50%;
 
     /* Hero — Decorative Frame */
-
     --hero-frame-inset-x: 13px;
     --hero-frame-inset-y: 71px;
     --hero-frame-width: 94%;
@@ -102,16 +107,6 @@
     --hero-title-size: clamp(2rem, 14.5vw, 4.25rem);
     --hero-subtitle-size: 0.875rem;
     --hero-cta-size: 0.9375rem;
-
-    --hero-location-weight: var(--font-weight-regular);
-    --hero-title-weight: var(--font-weight-regular);
-    --hero-subtitle-weight: var(--font-weight-regular);
-    --hero-cta-weight: var(--font-weight-regular);
-
-    --hero-location-line-height: var(--line-height-normal);
-    --hero-title-line-height: var(--line-height-none);
-    --hero-subtitle-line-height: var(--line-height-snug);
-    --hero-cta-line-height: var(--line-height-normal);
 
     /* Hero — Content Spacing */
     --hero-location-spacing: 4px;
@@ -142,13 +137,6 @@
 
     /* Grid System */
     --layout-columns: 4;
-    --layout-gutter: var(--grid-gap);
-
-    /* Page Grid */
-    --page-grid-gap: 0px;
-
-    /* Section Grid */
-    --section-grid-gap: var(--grid-gap);
 
     /* Hero Grid */
     --hero-grid-columns: 1;
