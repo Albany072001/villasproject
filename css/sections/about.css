@@ -1,0 +1,294 @@
+.about {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    width: 100%;
+    height: auto;
+    align-items: start;
+    justify-items: center;
+    background-color: var(--color-background-secondary);
+    color: var(--header-background);
+    padding-block: var(--section-padding);
+}
+
+/* Section content frame */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+    align-items: center;
+    justify-items: center;
+    gap: var(--space-lg);
+    width: 100%;
+    max-width: 1215px;
+    margin-inline: auto;
+    text-align: center;
+}
+
+/* Section heading */
+
+.about-title {
+    --animation-duration: 1000ms;
+    --animation-easing: ease-out;
+    --animation-delay: 0ms;
+
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: 1000px;
+    font-family: var(--font-heading);
+    font-size: 1.375rem;
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-tight);
+}
+
+/* ====================
+   ILLUSTRATION GRID
+   ====================*/
+
+.about-illustrations {
+    --animation-duration: 750ms;
+    --animation-delay: 50ms;
+
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: 
+        "palm-left villa-left"
+        "hotel hotel"
+        "villa-right villa-right"
+        "palm-right palm-right";
+
+    align-items: end;
+    justify-items: center;
+    column-gap: var(--space-md);
+    row-gap: var(--space-md);
+    width: 100%;
+}
+    
+/* Individual illustration containers */
+
+.about-illustration {
+    display: grid;
+    align-items: end;
+    justify-items: center;
+    width: 100%;
+    min-width: 0;
+}
+
+.about-illustration img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Individual illustration positioning */
+
+.about-palm-left {
+    grid-area: palm-left;
+    max-width: 145px;
+}
+
+.about-villa-left {
+    grid-area: villa-left;
+    max-width: 170px;
+}
+
+.about-hotel {
+    grid-area: hotel;
+    max-width: 250px;
+}
+
+.about-villa-right {
+    grid-area: villa-right;
+    max-width: 135px;
+}
+
+.about-palm-right {
+    grid-area: palm-right;
+    max-width: 145px;
+}
+
+/* Description Section */
+
+.about-description {
+    --animation-duration: 750ms;
+    --animation-delay: 150ms;
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: 1150px;
+    font-family: var(--font-body);
+    font-size: 0.9375rem;
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-normal);
+    text-align: center;
+}
+
+.about-description span {
+    display: inline;
+}
+
+/* =========================
+   VIEWPORT 2 — 480–767px
+   ========================= */
+
+@media (min-width: 480px) {
+
+    .about-grid {
+        gap: 40px;
+    }
+
+    .about-title {
+        font-size: 1.75rem;
+    }
+
+    .about-illustrations {
+        max-width: 520px;
+        column-gap: var(--grid-gap);
+        row-gap: var(--space-lg);
+    }
+
+    .about-palm-left,
+    .about-palm-right {
+        max-width: 175px;
+    }
+
+    .about-villa-left {
+        max-width: 200px;
+    }
+
+    .about-hotel {
+        max-width: 300px;
+    }
+
+    .about-villa-right {
+        max-width: 165px;
+    }
+
+    .about-description {
+        font-size: var(--font-size-base);
+    }
+}
+
+/* ==========================
+   VIEWPORT 3 — 768–1023px
+   =========================== */
+
+@media (min-width: 768px) {
+
+    .about {
+        padding-block: 64px;
+    }
+
+    .about-grid {
+        width: 90%;
+        gap: 40px;
+    }
+
+    .about-title {
+        font-size: 2.25rem;
+    }
+
+    .about-illustrations {
+        grid-template-columns:
+            1fr
+            1.2fr
+            1.8fr
+            1fr
+            1fr;
+
+        grid-template-areas: "palm-left villa-left hotel villa-right palm-right";
+        max-width: 100%;
+        gap: var(--grid-gap);
+    }
+
+    .about-palm-left,
+    .about-palm-right,
+    .about-villa-left,
+    .about-hotel,
+    .about-villa-right {
+        max-width: 100%;
+    }
+
+    .about-description {
+        font-size: 1.0625rem;
+    }
+}
+
+/* ===========================
+   VIEWPORT 4 — 1024–1439px
+   ============================ */
+
+@media (min-width: 1024px) {
+
+    .about {
+        padding-block: 80px;
+    }
+        
+    .about-grid {
+        width: 80%;
+        gap: 48px;
+    }
+
+    .about-title {
+        font-size: 2.75rem;
+    }
+
+    .about-illustrations {
+        grid-template-columns:
+            1fr
+            1.2fr
+            1.8fr
+            1fr
+            1fr;
+
+        gap: var(--grid-gap);
+    }
+
+    .about-description {
+        font-size: var(--font-size-lg);
+    }
+}
+
+/* =======================
+   VIEWPORT 5 — 1440px+
+   ========================*/
+
+@media (min-width: 1440px) {
+
+    .about {
+        padding-block-start: var(--section-padding);
+        padding-block-end: 90px;
+    }
+
+    .about-grid {
+        width: 65%;
+        max-width: 1215px;
+        padding-inline: 0;
+        gap: 56px;
+    }
+
+    .about-title {
+        font-size: 3.5rem;
+    }
+
+    .about-illustrations {
+        grid-template-columns:
+            1fr
+            1.2fr
+            1.8fr
+            1fr
+            1fr;
+
+        gap: var(--grid-gap);
+    }
+
+    .about-description {
+        font-size: 1.375rem;
+    }
+
+    .about-description span {
+        display: block;
+    }
+}
