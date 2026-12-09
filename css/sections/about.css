@@ -1,0 +1,39 @@
+.about {
+    display: grid;
+    grid-template-columns: (minmax(0, 1fr));
+    grid-template-rows: auto;
+    width: 100%;
+    height: auto;
+    align-items: center;
+    justify-items: center;
+    background-color: var(--color-background-secondary);
+    color: var(--header-background);
+    padding-block: var(--section-padding);
+}
+
+/* Section content frame */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+    align-items: center;
+    justify-items: center;
+    gap: var(--space-lg);
+    width: 100%;
+    max-width: 1215px;
+    margin-inline: auto;
+    text-align: center;
+}
+
+/* Section heading */
+
+.about-title {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: 1000px;
+    font-family: var(--font-heading);
+    font-size: 1.375rem;
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-tight);
+}
