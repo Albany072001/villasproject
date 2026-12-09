@@ -185,3 +185,166 @@
     object-fit: cover;
     object-position: center;
 }
+
+
+
+/* ============================
+   VIEWPORT 2 — 480px – 767px
+   ============================ */
+
+@media (min-width: 480px) {
+
+    .villas {
+        padding-block-start: var(--section-padding);
+    }
+
+    .villas > .container {
+        gap: var(--space-lg);
+    }
+
+    .villas-title {
+        font-size: var(--font-size-h2);
+    }
+
+    .villa-card {
+        max-width: 298px;
+    }
+
+    .villas-featured {
+        margin-top: var(--space-lg);
+    }
+
+    .villas-featured-title {
+        font-size: var(--font-size-h1);
+    }
+}
+
+/* =============================
+   VIEWPORT 3 — 768px – 1023px
+   ============================= */
+
+@media (min-width: 768px) {
+
+    .villas {
+        padding-block-start:
+            calc(var(--section-padding) * 0.75);
+    }
+
+    .villas > .container {
+        gap: calc(var(--space-lg) + var(--space-xs));
+    }
+
+    .villas-title {
+        font-size: var(--font-size-h2);
+    }
+
+    .villas-options {
+        gap: var(--grid-gap);
+    }
+
+    .villas-featured {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas: "content image";
+
+        gap: 0;
+        margin-top: var(--space-lg);
+    }
+
+    .villas-featured-content {
+        padding: var(--grid-gap);
+    }
+
+    .villas-featured-title {
+        font-size: var(--font-size-h2);
+
+        margin-bottom:
+            calc(var(--space-xl) - var(--space-md));
+    }
+}
+
+/* ==============================
+   VIEWPORT 4 — 1024px – 1439px
+   =============================== */
+
+@media (min-width: 1024px) {
+
+    .villas {
+        padding-block-start: var(--space-xl);
+    }
+
+    .villas-options {
+        grid-template-columns:
+            repeat(var(--grid-columns), minmax(0, 1fr));
+
+        column-gap: clamp(
+            var(--grid-gap),
+            6vw,
+            104px
+        );
+    }
+
+    .villa-card {
+        max-width: 298px;
+
+        gap: var(--space-md);
+    }
+
+    .villa-title {
+        font-size: var(--font-size-h3);
+    }
+
+    .villa-price {
+        font-size: var(--font-size-lg);
+    }
+
+    .villa-details {
+        font-size: var(--font-size-sm);
+    }
+
+    .villas-featured {
+        margin-top:
+            calc(var(--space-xl) - var(--space-md));
+    }
+
+    .villas-featured-title {
+        font-size: var(--font-size-h2);
+
+        margin-bottom:
+            calc(var(--space-xl) + var(--space-sm));
+    }
+
+    .villas-featured-content {
+        padding-inline: var(--container-padding);
+    }
+
+    .villas-featured-divider {
+        margin-bottom:
+            calc(var(--space-md) + var(--space-sm));
+    }
+
+    .villas-featured-descriptions {
+        font-size: var(--font-size-lg);
+        line-height: var(--line-height-normal);
+    }
+}
+
+/* ======================
+   VIEWPORT 5 — 1440px+
+   ======================= */
+
+@media (min-width: 1440px) {
+
+    .villa-details {
+        font-size: calc(
+            var(--font-size-sm) + 0.0625rem
+        );
+    }
+
+    .villas-featured-content {
+        padding-inline: var(--grid-gap);
+    }
+
+    .villas-featured-descriptions {
+        font-size: var(--font-size-xl);
+    }
+}
