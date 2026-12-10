@@ -157,3 +157,74 @@
     font-size: 1.5em;
 }
 
+/* ============
+   Animations
+   ============= */
+
+/* Initial State */
+
+.site-footer.is-pending .footer-title span,
+.site-footer.is-pending .footer-contact > *,
+.site-footer.is-pending .footer-socials a,
+.site-footer.is-pending .footer-logo span {
+    opacity: 0;
+}
+
+/* Fade-in Animation */
+
+.site-footer.is-visible .footer-title span,
+.site-footer.is-visible .footer-contact > *,
+.site-footer.is-visible .footer-socials a,
+.site-footer.is-visible .footer-logo span {
+    animation: fade-in 800ms ease-out both;
+}
+
+/* Heading Animation Sequence */
+
+.site-footer.is-visible .footer-title span:nth-child(1) {
+    animation-delay: 0ms;
+}
+
+.site-footer.is-visible .footer-title span:nth-child(2) {
+    animation-delay: 200ms;
+}
+
+/* Contact Animation Sequence */
+
+.site-footer.is-visible .footer-contact > :nth-child(1) {
+    animation-delay: 400ms;
+}
+
+.site-footer.is-visible .footer-contact > :nth-child(2) {
+    animation-delay: 500ms;
+}
+
+.site-footer.is-visible .footer-contact > :nth-child(3) {
+    animation-delay: 600ms;
+}
+
+
+/* Social Media Animation Sequence */
+
+.site-footer.is-visible .footer-socials a:nth-child(1) {
+    animation-delay: 700ms;
+}
+
+.site-footer.is-visible .footer-socials a:nth-child(2) {
+    animation-delay: 800ms;
+}
+
+.site-footer.is-visible .footer-socials a:nth-child(3) {
+    animation-delay: 900ms;
+}
+
+/* Brand Name Animation Sequence */
+
+.site-footer.is-visible .footer-logo span:nth-child(1) {
+    animation-delay: 1000ms;
+}
+
+.site-footer.is-visible .footer-logo span:nth-child(2) {
+    animation-delay: 1200ms;
+}
+
