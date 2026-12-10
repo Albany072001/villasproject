@@ -1,0 +1,30 @@
+.site-footer {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: grid;
+    min-height: 705px;
+    background-color: var(--color-black);
+    color: var(--header-background);
+}
+
+.site-footer .section-grid.container {
+    position: relative;
+    z-index: var(--z-overlay);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 1fr auto auto auto;
+    grid-template-areas:
+        "title"
+        "contact"
+        "socials"
+        "logo";
+
+    gap: var(--grid-gap);
+    width: 100%;
+    max-width: var(--container-max-width);
+    margin-inline: auto;
+    padding: var(--section-padding) var(--container-padding);
+    box-sizing: border-box;
+}
+
