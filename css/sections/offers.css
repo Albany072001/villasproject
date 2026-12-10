@@ -246,3 +246,55 @@
         margin-block-start: var(--space-md);
     }
 }
+
+/* ==============================
+   VIEWPORT 3 — 768px – 1023px
+   ============================== */
+
+@media (min-width: 768px) {
+
+    .offers .section-grid {
+        gap: 48px;
+    }
+
+    /* Three-Column Layout */
+
+    .offers .offers-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-areas: none;
+        gap: var(--grid-gap);
+        align-items: stretch;
+    }
+
+    /* Restore Individual Cards */
+
+    .offers .offer-card {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: 230px auto;
+        gap: var(--space-lg);
+        width: 100%;
+        min-width: 0;
+        justify-items: center;
+        align-content: start;
+    }
+
+    /* Reset Mobile Illustration Placement */
+
+    .offers .offer-card:nth-child(n) .offer-image {
+        grid-area: auto;
+        justify-self: center;
+        width: 100%;
+        max-width: 100%;
+        height: 230px;
+    }
+
+    /* Reset Mobile Content Placement */
+
+    .offers .offer-card:nth-child(n) .offer-content {
+        grid-area: auto;
+        width: 100%;
+        max-width: 384px;
+        margin-block-start: 0;
+    }
+}
