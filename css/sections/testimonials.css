@@ -135,3 +135,28 @@
         min-height: 0;
     }
 }
+
+/* =============================
+   VIEWPORT 4 — 1024 – 1439px
+   ============================= */
+
+@media (min-width: 1024px) {
+
+    .testimonials .section-grid {
+        grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
+        column-gap: var(--space-xl);
+        max-width: 1200px;
+    }
+
+    .testimonials-title {
+        margin-bottom: var(--space-2xl);
+    }
+
+    .testimonial {
+        max-width: none;
+    }
+
+    .testimonial-author {
+        font-size: var(--font-size-h3);
+    }
+}
