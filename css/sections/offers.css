@@ -1,0 +1,381 @@
+.offers {
+    background-color: var(--header-background);
+    color: var(--color-background-secondary);
+    padding-block: var(--section-padding);
+}
+
+/* Section Grid */
+
+.offers .section-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    align-content: start;
+    gap: var(--space-lg);
+}
+
+/* Section Title */
+
+.offers .section-title {
+    grid-column: 1 / -1;
+    font-family: var(--font-heading);
+    font-size: var(--font-size-h2);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-tight);
+    letter-spacing: var(--letter-spacing-normal);
+    color: var(--color-background-secondary);
+    text-align: center;
+    margin: 0;
+}
+
+/* Offers Grid */
+
+.offers .offers-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+        "summer-image wine-image"
+        "gift-image   gift-image"
+        "summer-text  summer-text"
+        "wine-text    wine-text"
+        "gift-text    gift-text";
+
+    gap: var(--grid-gap);
+    width: 100%;
+    max-width: 1216px;
+    margin-inline: auto;
+    justify-items: center;
+    align-items: start;
+}
+
+/*============
+    OFFER 1 
+==============*/
+
+/* Offer Card */
+
+.offers .offer-card {
+    display: contents;
+}
+
+/* Illustration Containers */
+
+.offers .offer-image {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
+    align-items: end;
+    justify-items: center;
+    width: 100%;
+    height: 235px;
+    min-width: 0;
+    min-height: 0;
+}
+
+/* SVG Illustrations */
+
+.offers .offer-image img,
+.offers .offer-image svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 250px;
+    max-height: 100%;
+    object-fit: contain;
+    object-position: center bottom;
+}
+
+/* Flower pot Illustration */
+
+.offers .offer-card:nth-child(1) .offer-image {
+    grid-area: summer-image;
+    justify-self: end;
+    max-width: 160px;
+}
+
+/*============
+    OFFER 2 
+==============*/
+
+/* Wine Illustration */
+
+.offers .offer-card:nth-child(2) .offer-image {
+    grid-area: wine-image;
+    justify-self: start;
+    max-width: 85px;
+}
+
+/* Gift Illustration */
+
+.offers .offer-card:nth-child(3) .offer-image {
+    grid-area: gift-image;
+    justify-self: center;
+    width: 205px;
+    max-width: 100%;
+    height: 180px;
+}
+
+/* Offer Content */
+
+.offers .offer-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-sm);
+    width: 100%;
+    max-width: 320px;
+    min-width: 0;
+    text-align: center;
+}
+
+/* Summer Content */
+
+.offers .offer-card:nth-child(1) .offer-content {
+    grid-area: summer-text;
+    margin-block-start: var(--space-lg);
+}
+
+/* Wine Content */
+
+.offers .offer-card:nth-child(2) .offer-content {
+    grid-area: wine-text;
+}
+
+/*============
+    OFFER 3
+==============*/
+
+/* Gift Content */
+
+.offers .offer-card:nth-child(3) .offer-content {
+    grid-area: gift-text;
+}
+
+/* Offer Title */
+
+.offers .offer-title {
+    font-family: var(--font-body);
+    font-size: var(--font-size-h4);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-snug);
+    letter-spacing: var(--letter-spacing-normal);
+    color: var(--color-background-secondary);
+    margin: 0;
+}
+
+/* Offer Description */
+
+.offers .offer-description {
+    font-family: var(--font-body);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-normal);
+    letter-spacing: var(--letter-spacing-normal);
+    color: var(--color-background-secondary);
+    margin: 0;
+}
+
+/*=============
+    ANIMATIONS 
+=============== */
+
+.offers.is-visible .fade-in {
+    animation: fade-in 800ms ease-out both;
+}
+
+/* Section Heading */
+
+.offers.is-visible .section-title.fade-in {
+    animation-delay: 0ms;
+}
+
+/* SVG Illustrations */
+
+.offers.is-visible .offer-image.fade-in {
+    animation-delay: 200ms;
+}
+
+/* Offer Titles */
+
+.offers.is-visible .offer-title.fade-in {
+    animation-delay: 400ms;
+}
+
+/* Offer Descriptions */
+
+.offers.is-visible .offer-description.fade-in {
+    animation-delay: 600ms;
+}
+
+/* ==============================
+   VIEWPORT 2 — 480px – 767px
+   ============================== */
+
+@media (min-width: 480px) {
+
+    .offers .section-grid {
+        gap: var(--space-lg);
+    }
+
+    .offers .offers-grid {
+        column-gap: var(--space-lg);
+        row-gap: var(--space-lg);
+    }
+
+    .offers .offer-image {
+        height: 250px;
+    }
+
+    .offers .offer-card:nth-child(1) .offer-image {
+        max-width: 180px;
+    }
+
+    .offers .offer-card:nth-child(2) .offer-image {
+        max-width: 90px;
+    }
+
+    .offers .offer-card:nth-child(3) .offer-image {
+        width: 230px;
+        height: 200px;
+    }
+
+    .offers .offer-content {
+        max-width: 384px;
+    }
+
+    .offers .offer-card:nth-child(1) .offer-content {
+        margin-block-start: var(--space-md);
+    }
+}
+
+/* ==============================
+   VIEWPORT 3 — 768px – 1023px
+   ============================== */
+
+@media (min-width: 768px) {
+
+    .offers .section-grid {
+        gap: 48px;
+    }
+
+    /* Three-Column Layout */
+
+    .offers .offers-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-areas: none;
+        gap: var(--grid-gap);
+        align-items: stretch;
+    }
+
+    /* Restore Individual Cards */
+
+    .offers .offer-card {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: 230px auto;
+        gap: var(--space-lg);
+        width: 100%;
+        min-width: 0;
+        justify-items: center;
+        align-content: start;
+    }
+
+    /* Reset Mobile Illustration Placement */
+
+    .offers .offer-card:nth-child(n) .offer-image {
+        grid-area: auto;
+        justify-self: center;
+        width: 100%;
+        max-width: 100%;
+        height: 230px;
+    }
+
+    /* Reset Mobile Content Placement */
+
+    .offers .offer-card:nth-child(n) .offer-content {
+        grid-area: auto;
+        width: 100%;
+        max-width: 384px;
+        margin-block-start: 0;
+    }
+}
+
+/* ===============================
+   VIEWPORT 4 — 1024px – 1439px
+   =============================== */
+
+@media (min-width: 1024px) {
+
+    .offers {
+        padding-block: 72px 80px;
+    }
+
+    .offers .section-grid {
+        gap: 48px;
+    }
+
+    .offers .offers-grid {
+        grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
+        gap: var(--grid-gap);
+    }
+
+    .offers .offer-card {
+        grid-template-rows: 250px auto;
+        gap: 48px;
+    }
+
+    .offers .offer-card:nth-child(n) .offer-image {
+        height: 250px;
+    }
+
+    .offers .offer-content {
+        gap: var(--space-sm);
+    }
+
+    .offers .offer-title {
+        font-size: var(--font-size-h3);
+    }
+
+    .offers .offer-description {
+        font-size: var(--font-size-lg);
+    }
+}
+
+/* ========================
+   VIEWPORT 5 — 1440px+
+   ======================== */
+
+@media (min-width: 1440px) {
+
+    .offers {
+        padding-block: 76px 100px;
+    }
+
+    .offers .section-grid {
+        gap: 50px;
+    }
+
+    .offers .section-title {
+        font-size: var(--font-size-h2);
+    }
+
+    .offers .offer-card {
+        grid-template-rows: 280px auto;
+        gap: 56px;
+    }
+
+    .offers .offer-card:nth-child(n) .offer-image {
+        height: 280px;
+    }
+
+    .offers .offer-content {
+        gap: var(--space-md);
+    }
+
+    .offers .offer-title {
+        font-size: var(--font-size-h3);
+    }
+
+    .offers .offer-description {
+        font-size: var(--font-size-lg);
+    }
+}
