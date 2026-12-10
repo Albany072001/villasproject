@@ -16,7 +16,6 @@
 @import url("./sections/villas.css") layer(sections);
 @import url("./sections/offers.css") layer(sections);
 @import url("./sections/testimonials.css") layer(sections);
-@import url("./sections/contact.css") layer(sections);
 @import url("./sections/footer.css") layer(sections);
 
 /* Animations */
