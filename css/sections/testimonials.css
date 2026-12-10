@@ -160,3 +160,27 @@
         font-size: var(--font-size-h3);
     }
 }
+
+/* ========================
+   VIEWPORT 5 — 1440px+
+   ========================*/
+
+@media (min-width: 1440px) {
+
+    .testimonials .section-grid {
+        max-width: 1320px;
+        column-gap: var(--space-xl);
+    }
+
+    .testimonials-title {
+        margin-bottom: calc(var(--space-2xl) + var(--space-lg));
+    }
+
+    .testimonial-text {
+        font-size: var(--font-size-lg);
+    }
+
+    .testimonial-author {
+        font-size: var(--font-size-h2);
+    }
+}
