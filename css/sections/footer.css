@@ -228,3 +228,101 @@
     animation-delay: 1200ms;
 }
 
+/* ================================
+   VIEWPORT 2 — 480px – 767px
+   ================================*/
+
+@media (min-width: 480px) {
+
+    .site-footer {
+        min-height: 720px;
+    }
+
+    .footer-title span:first-child {
+        font-size: var(--font-size-h2);
+    }
+
+    .footer-title span:last-child {
+        font-size: var(--font-size-h1);
+    }
+}
+
+/* ================================
+   VIEWPORT 3 — 768px – 1023px
+   ================================*/
+
+@media (min-width: 768px) {
+
+    .site-footer {
+        min-height: 650px;
+    }
+
+    .site-footer .section-grid.container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: 1fr auto auto;
+        grid-template-areas:
+            "title   title"
+            "contact logo"
+            "socials logo";
+    }
+
+    .footer-contact {
+        padding-inline-start: 0;
+        padding-bottom: var(--space-lg);
+    }
+
+    .footer-socials {
+        padding-inline-start: 0;
+    }
+
+    .footer-logo {
+        justify-self: end;
+        align-self: end;
+
+        margin-top: 0;
+    }
+}
+
+/* ================================
+   VIEWPORT 4 — 1024px – 1439px
+   ================================*/
+
+@media (min-width: 1024px) {
+
+    .site-footer {
+        min-height: 680px;
+    }
+
+    .site-footer .section-grid.container {
+        width: 80%;
+    }
+
+    .footer-title span:first-child {
+        font-size: var(--font-size-h2);
+    }
+
+    .footer-title span:last-child {
+        font-size: var(--font-size-h1);
+    }
+}
+
+/* ================================
+   VIEWPORT 5 — 1440px+ 
+   ================================*/
+
+@media (min-width: 1440px) {
+
+    .site-footer {
+        min-height: clamp(680px, 41vw, 820px);
+    }
+
+    .site-footer .section-grid.container {
+        width: 65%;
+        padding-inline: 0;
+        padding-block: var(--space-xl);
+    }
+
+    .footer-title span:last-child {
+        font-size: calc(var(--font-size-h1) * 0.85);
+    }
+}
