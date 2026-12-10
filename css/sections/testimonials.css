@@ -96,3 +96,18 @@
 .testimonials.is-visible .testimonial-author.fade-in {
     animation-delay: 100ms;
 }
+
+/* ============================
+   VIEWPORT 2 — 480 – 767px
+   ============================= */
+
+@media (min-width: 480px) {
+
+    .testimonials-title {
+        font-size: var(--font-size-h1);
+    }
+
+    .testimonial {
+        max-width: 400px;
+    }
+}
