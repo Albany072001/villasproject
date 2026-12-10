@@ -339,3 +339,43 @@
         font-size: var(--font-size-lg);
     }
 }
+
+/* ========================
+   VIEWPORT 5 — 1440px+
+   ======================== */
+
+@media (min-width: 1440px) {
+
+    .offers {
+        padding-block: 76px 100px;
+    }
+
+    .offers .section-grid {
+        gap: 50px;
+    }
+
+    .offers .section-title {
+        font-size: var(--font-size-h2);
+    }
+
+    .offers .offer-card {
+        grid-template-rows: 280px auto;
+        gap: 56px;
+    }
+
+    .offers .offer-card:nth-child(n) .offer-image {
+        height: 280px;
+    }
+
+    .offers .offer-content {
+        gap: var(--space-md);
+    }
+
+    .offers .offer-title {
+        font-size: var(--font-size-h3);
+    }
+
+    .offers .offer-description {
+        font-size: var(--font-size-lg);
+    }
+}
