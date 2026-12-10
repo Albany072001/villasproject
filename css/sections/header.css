@@ -13,6 +13,10 @@
     background-color: var(--header-background);
 }
 
+/* ====================
+    NAVIGATION BAR
+   ==================== */
+
 .navbar {
     position: relative;
     display: flex;
@@ -24,7 +28,9 @@
     padding-inline: 10px;
 }
 
-/* Menu button */
+/* ========================
+   HAMBURGER BUTTON
+   ========================= */
 .navbar-toggle {
     display: flex;
     flex-direction: column;
@@ -46,12 +52,12 @@
     height: var(--header-toggle-line-height);
     flex-shrink: 0;
     background-color: var(--header-icon-color);
-    transition:
-        transform var(--transition-normal),
-        opacity var(--transition-normal);
+    transition: transform var(--transition-normal), opacity var(--transition-normal);
 }
 
-/* Mobile menu */
+/* ========================
+   BASE MOBILE MENU
+   =========================*/
 .navbar-menu {
     display: none;
     position: absolute;
@@ -68,7 +74,9 @@
     display: flex;
 }
 
-/* Navigation links */
+/* =====================
+   NAVIGATION LINKS
+   ======================*/
 .navbar-link {
     display: block;
     padding: var(--space-sm) var(--space-md);
@@ -89,14 +97,13 @@
     color: var(--color-secondary);
 }
 
-/* Menu button active state */
+/* ===========================
+   HAMBURGER ACTIVE STATE
+   ============================ */
 .navbar-toggle[aria-expanded="true"]
 .navbar-toggle-line:nth-child(1) {
     transform: translateY(
-        calc(
-            var(--header-toggle-line-gap, 4px) +
-            var(--header-toggle-line-height)
-        )
+        calc(var(--header-toggle-line-gap, 4px) + var(--header-toggle-line-height))
     ) rotate(45deg);
 }
 
@@ -108,16 +115,86 @@
 .navbar-toggle[aria-expanded="true"]
 .navbar-toggle-line:nth-child(3) {
     transform: translateY(
-        calc(
-            -1 * (
-                var(--header-toggle-line-gap, 4px) +
-                var(--header-toggle-line-height)
-            )
-        )
+        calc(-1 * (var(--header-toggle-line-gap, 4px) + var(--header-toggle-line-height)))
     ) rotate(-45deg);
 }
 
-/* Desktop navigation */
+/* ==================================
+   NAVIGATION BACKDROP — BASE STATE
+   =================================== */
+
+.navbar-backdrop {
+    display: none;
+}
+
+/* =============================
+   MOBILE OFF-CANVAS NAVIGATION
+   ============================== */
+
+@media (width < 1024px) {
+
+    /* Override the base dropdown only when JavaScript is enabled. */
+    .js-enabled .navbar-menu {
+        display: flex;
+        position: fixed;
+        inset: 0 0 auto auto;
+        width: 80%;
+        height: 100vh;
+        height: 100dvh;
+        box-sizing: border-box;
+        gap: 18px;
+        padding: 14px 28px;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        z-index: 2;
+        transform: translateX(100%);
+        visibility: hidden;
+        transition: transform 300ms ease, visibility 300ms;
+    }
+
+    .js-enabled .navbar-menu.is-open {
+        transform: translateX(0);
+        visibility: visible;
+    }
+
+    .js-enabled .navbar-menu .navbar-link {
+        padding: 0;
+        text-align: left;
+        letter-spacing: normal;
+    }
+
+    .js-enabled .navbar-backdrop {
+        display: block;
+        position: fixed;
+        inset: 0;
+        z-index: 1;
+        background-color: rgba(48, 66, 84, 0.45);
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transition: opacity 300ms ease, visibility 300ms;
+    }
+
+    .js-enabled .navbar-backdrop.is-visible {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+    }
+
+    body.menu-open {
+        overflow: hidden;
+    }
+
+    /* Keep the keyboard-focused toggle visible above the drawer. */
+    .js-enabled .navbar-toggle[aria-expanded="true"]:focus-visible {
+        position: relative;
+        z-index: 3;
+    }
+}
+
+/* =====================
+   DESKTOP NAVIGATION
+   ====================== */
 @media (min-width: 1024px) {
 
     .navbar-toggle {

@@ -1,6 +1,6 @@
-/* ==========================================
-   01 — GLOBAL ANIMATION KEYFRAMES
-   ========================================== */
+/* =============================
+   GLOBAL ANIMATION KEYFRAMES
+   ============================= */
 
 /* Fade In */
 
@@ -80,10 +80,9 @@
     }
 }
 
-
-/* ==========================================
-   02 — REUSABLE ANIMATION CLASSES
-   ========================================== */
+/* ==============================
+   REUSABLE ANIMATION CLASSES
+   =============================== */
 
 /* Fade In */
 
@@ -142,14 +141,9 @@
         both;
 }
 
-
-/* ==========================================
-   03 — SECTION-SPECIFIC ANIMATIONS
-   ========================================== */
-
-/* ------------------------------------------
-   INDEX.HTML / SECTION 01 — HOME (HERO)
-   ------------------------------------------ */
+/* =============================
+   SECTION-SPECIFIC ANIMATIONS
+   ============================== */
 
 /* Location Reveal */
 
@@ -201,24 +195,22 @@
         both;
 }
 
-
-/* ------------------------------------------
-   INDEX.HTML / SECTION 02 — ABOUT
-   Uses global .animate-fade-in; no local rules.
-   ------------------------------------------ */
-
-/* ------------------------------------------
-   INDEX.HTML / SECTION 03 — VILLAS
-   Uses global fade-in, typewriter and line reveal.
-   Timing configuration lives in villas.css.
-   ------------------------------------------ */
-
-/* INDEX.HTML / SECTIONS 04–06 — OFFERS, TESTIMONIALS,
-   CONTACT AND FOOTER: no animation rules yet. */
-
 /* ==========================================
-   04 — ACCESSIBILITY
+   SCROLL-TRIGGERED ANIMATION CONTROL
    ========================================== */
+
+.is-pending,
+.is-pending *,
+.is-pending::before,
+.is-pending::after,
+.is-pending *::before,
+.is-pending *::after {
+    animation-play-state: paused !important;
+}
+
+/* =================
+   ACCESSIBILITY
+   ================== */
 
 @media (prefers-reduced-motion: reduce) {
 
