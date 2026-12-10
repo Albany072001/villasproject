@@ -139,3 +139,37 @@
 .offers .offer-card:nth-child(2) .offer-content {
     grid-area: wine-text;
 }
+
+/*============
+    OFFER 3
+==============*/
+
+/* Gift Content */
+
+.offers .offer-card:nth-child(3) .offer-content {
+    grid-area: gift-text;
+}
+
+/* Offer Title */
+
+.offers .offer-title {
+    font-family: var(--font-body);
+    font-size: var(--font-size-h4);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-snug);
+    letter-spacing: var(--letter-spacing-normal);
+    color: var(--color-background-secondary);
+    margin: 0;
+}
+
+/* Offer Description */
+
+.offers .offer-description {
+    font-family: var(--font-body);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-normal);
+    letter-spacing: var(--letter-spacing-normal);
+    color: var(--color-background-secondary);
+    margin: 0;
+}
