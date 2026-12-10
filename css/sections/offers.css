@@ -1,0 +1,49 @@
+.offers {
+    background-color: var(--header-background);
+    color: var(--color-background-secondary);
+    padding-block: var(--section-padding);
+}
+
+/* Section Grid */
+
+.offers .section-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    align-content: start;
+    gap: var(--space-lg);
+}
+
+/* Section Title */
+
+.offers .section-title {
+    grid-column: 1 / -1;
+    font-family: var(--font-heading);
+    font-size: var(--font-size-h2);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-tight);
+    letter-spacing: var(--letter-spacing-normal);
+    color: var(--color-background-secondary);
+    text-align: center;
+    margin: 0;
+}
+
+/* Offers Grid */
+
+.offers .offers-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+        "summer-image wine-image"
+        "gift-image   gift-image"
+        "summer-text  summer-text"
+        "wine-text    wine-text"
+        "gift-text    gift-text";
+
+    gap: var(--grid-gap);
+    width: 100%;
+    max-width: 1216px;
+    margin-inline: auto;
+    justify-items: center;
+    align-items: start;
+}
