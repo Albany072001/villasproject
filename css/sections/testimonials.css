@@ -70,3 +70,29 @@
     line-height: var(--line-height-tight);
     margin: 0;
 }
+
+/*=============
+    ANIMATIONS
+=============== */
+
+.testimonials.is-visible .fade-in {
+    animation: fade-in 300ms ease-out both;
+}
+
+/* Section Heading */
+
+.testimonials.is-visible .testimonials-title.fade-in {
+    animation-delay: 0ms;
+}
+
+/* Testimonial Text */
+
+.testimonials.is-visible .testimonial-text.fade-in {
+    animation-delay: 50ms;
+}
+
+/* Guest Signature */
+
+.testimonials.is-visible .testimonial-author.fade-in {
+    animation-delay: 100ms;
+}
