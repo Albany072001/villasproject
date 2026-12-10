@@ -173,3 +173,35 @@
     color: var(--color-background-secondary);
     margin: 0;
 }
+
+/*=============
+    ANIMATIONS 
+=============== */
+
+.offers.is-visible .fade-in {
+    animation: fade-in 800ms ease-out both;
+}
+
+/* Section Heading */
+
+.offers.is-visible .section-title.fade-in {
+    animation-delay: 0ms;
+}
+
+/* SVG Illustrations */
+
+.offers.is-visible .offer-image.fade-in {
+    animation-delay: 200ms;
+}
+
+/* Offer Titles */
+
+.offers.is-visible .offer-title.fade-in {
+    animation-delay: 400ms;
+}
+
+/* Offer Descriptions */
+
+.offers.is-visible .offer-description.fade-in {
+    animation-delay: 600ms;
+}
