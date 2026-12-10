@@ -103,3 +103,57 @@
     text-decoration: none;
 }
 
+/* =====================
+   SOCIAL MEDIA ICONS
+   ====================== */
+
+.footer-socials {
+    grid-area: socials;
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding-inline-start: var(--space-lg);
+}
+
+.footer-socials a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--space-lg);
+    height: var(--space-lg);
+}
+
+.footer-socials img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+
+/* ===============
+    BRAND NAME
+   =============== */
+
+.footer-logo {
+    grid-area: logo;
+    justify-self: start;
+    display: flex;
+    flex-direction: column;
+    margin-top: var(--space-md);
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-none);
+    text-align: center;
+}
+
+.footer-logo span {
+    display: block;
+}
+
+.footer-logo span::first-letter {
+    font-family: var(--font-display);
+    font-size: 1.5em;
+}
+
