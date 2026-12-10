@@ -92,3 +92,50 @@
     justify-self: end;
     max-width: 160px;
 }
+
+/*============
+    OFFER 2 
+==============*/
+
+/* Wine Illustration */
+
+.offers .offer-card:nth-child(2) .offer-image {
+    grid-area: wine-image;
+    justify-self: start;
+    max-width: 85px;
+}
+
+/* Gift Illustration */
+
+.offers .offer-card:nth-child(3) .offer-image {
+    grid-area: gift-image;
+    justify-self: center;
+    width: 205px;
+    max-width: 100%;
+    height: 180px;
+}
+
+/* Offer Content */
+
+.offers .offer-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-sm);
+    width: 100%;
+    max-width: 320px;
+    min-width: 0;
+    text-align: center;
+}
+
+/* Summer Content */
+
+.offers .offer-card:nth-child(1) .offer-content {
+    grid-area: summer-text;
+    margin-block-start: var(--space-lg);
+}
+
+/* Wine Content */
+
+.offers .offer-card:nth-child(2) .offer-content {
+    grid-area: wine-text;
+}
